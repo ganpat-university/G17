@@ -220,7 +220,7 @@ def get_chatbot_response(user_message):
         return "You're welcome! 😊 I'm happy I could help. Feel free to ask if you have any other questions about CrediPredict."
 
     # ── Try Hugging Face API if token available ────────────────────────────────
-    if hf_token and hf_token != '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':
+    if hf_token and hf_token != 'YOUR_HF_TOKEN':
         try:
             prompt = f"{SYSTEM_PROMPT}\n\nUser: {user_message}\nAssistant:"
             response = requests.post(
